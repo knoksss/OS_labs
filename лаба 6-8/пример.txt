@@ -1,0 +1,13 @@
+create 10 -1
+create 20 -1
+exec 10
+abracadabra
+abra
+exec 20
+aaaaa
+aaa
+exec 10
+abracadabra
+mmm
+pingall
+exit

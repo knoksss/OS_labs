@@ -1,0 +1,6 @@
+/controller
+/worker
+*.log
+!/trace.log
+!/trace_failure.log
+__pycache__/
